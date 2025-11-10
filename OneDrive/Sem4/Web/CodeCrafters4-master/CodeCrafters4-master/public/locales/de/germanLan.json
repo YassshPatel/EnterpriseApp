@@ -1,0 +1,18 @@
+{
+  "instagram-generator": {
+    "instagramCaptionH1": "Generator für Instagram-Untertitel",
+    "instagramCaptionSubTitle": "Verwenden Sie KI, um Bildunterschriften für beliebige Bilder zu generieren.",
+    "description-input": {
+      "label": "GEBEN SIE EINE BESCHREIBUNG EIN",
+      "placeholder": "Worum sollte es in der Instagram-Bildunterschrift gehen?"
+    }
+  },
+  "bio-generator": {
+    "bioGeneratorH1": "Biogenerator",
+    "bioGeneratorSubTitle": "Verwenden Sie KI, um Bildunterschriften für beliebige Bilder zu generieren.",
+    "description-input": {
+      "label": "GEBEN SIE EINE BESCHREIBUNG EIN",
+      "placeholder": "Worum soll es in der Biografie gehen?"
+    }
+  }
+}

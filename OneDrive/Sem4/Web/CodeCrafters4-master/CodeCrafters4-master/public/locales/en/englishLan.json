@@ -1,0 +1,18 @@
+{
+  "instagram-generator": {
+    "instagramCaptionH1": "Instagram Caption Generator",
+    "instagramCaptionSubTitle": "Use AI to generate captions for Instagram. 100% free, no login required.",
+    "description-input": {
+      "label": "ENTER A DESCRIPTION",
+      "placeholder": "What should the Instagram caption be about?"
+    }
+  },
+  "bio-generator": {
+    "bioGeneratorH1": "Bio Generator",
+    "bioGeneratorSubTitle": "Use AI to generate captions for any images.",
+    "description-input": {
+      "label": "ENTER A DESCRIPTION",
+      "placeholder": "What should the bio be about?"
+    }
+  }
+}
